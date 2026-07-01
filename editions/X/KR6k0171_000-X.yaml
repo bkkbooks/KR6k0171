@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6k0171/x/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 資持記立題拾義
+  edition:
+    short: x
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X44/X44n0742.xml
+    old_id: X44n0742
+hash: sha256:42a1b02cc0e80dd85381031260ee6d6e5989f7f72ba68fa2f6092daf70f826be

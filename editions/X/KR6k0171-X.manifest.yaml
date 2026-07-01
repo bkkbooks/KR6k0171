@@ -1,0 +1,58 @@
+canonical_identifier: bkk:krp/KR6k0171/X/v1
+canonical_location: https://kanripo.org/bkk/KR6k0171/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 資持記立題拾義
+  identifiers:
+    krp: KR6k0171
+    cbeta: X44n0742
+    cbeta_old_id: X44n0742
+    authorityid: CA0002817
+    json_key: X0742
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X44/X44n0742.xml
+    old_id: X44n0742
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6k0171_000-X.yaml, hash: 'sha256:42a1b02cc0e80dd85381031260ee6d6e5989f7f72ba68fa2f6092daf70f826be'}
+  - {seq: 1, filename: KR6k0171_001-X.yaml, hash: 'sha256:c6e338fe32d8472811d7aaa6168c9f2f3a4820d69d2a2fe267e3ba783ddc93c0'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6k0171_000-X.markers.yaml, hash: 'sha256:df1108df3edfb20dbc37e72b878e83bfeae0b2237887d66df7d12fb01727fb42'}
+  - {seq: 1, role: markers, filename: assets/KR6k0171_001-X.markers.yaml, hash: 'sha256:591209d00359676f34c8ce740eda7120e874cbb004852184b6ca327e11694a1a'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6k0171_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 2879
+  label: 資持立題拾義
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0171_X_001-mulu-1
+    span:
+    - body
+    - 10
+    - 10
+  label: 前文
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0171_X_001-mulu-2
+    span:
+    - body
+    - 1390
+    - 1390
+  label: 釋資持題
+  type: mulu
+  level: 1
+hash: sha256:335261398066274a85f4073ad23c2b0eb72184f6bf9fd5359f2755f74341e2ef
